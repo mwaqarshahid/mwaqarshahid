@@ -36,11 +36,6 @@
       src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg"
       alt="https://www.facebook.com/m.waqar.shahid" height="30" width="40" />
   </a>
-  <a href="https://www.instagram.com/m_waqar_shahid/" target="blank">
-    <img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-      alt="https://www.instagram.com/m_waqar_shahid/" height="30" width="40" />
-  </a>
   <a href="https://www.youtube.com/@mwaqarshahid" target="blank">
     <img align="center"
       src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg"
