@@ -46,6 +46,11 @@
       src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg"
       alt="https://leetcode.com/vkyyyyyyy/" height="30" width="40" />
   </a>
+  <a href="https://gravatar.com/muhammadwaqarshahid" target="blank">
+    <img align="center"
+      src="https://cdn.simpleicons.org/gravatar/1E8CBE"
+      alt="https://gravatar.com/muhammadwaqarshahid" height="30" width="40" />
+  </a>
 </p>
 
 <br />
